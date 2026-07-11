@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language title="Español (ES)" date_format="j M Y" date_short_format="M 'y" date_short_recent_format="M j" time_format="H:i" currency_format="{value}{symbol}" week_start="1" decimal_point="," thousands_separator="." label_separator=":" comma_separator=", " ellipsis="…" parenthesis_open="(" parenthesis_close=")" language_code="es-ES" text_direction="LTR" user_selectable="1" addon_id="NF/Discord" base_version_id="2080700" export_version="2">
+  <phrase title="admin_navigation.nfDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Discord]]></phrase>
+  <phrase title="admin_navigation.nfDiscordChannels" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Canales de Discord]]></phrase>
+  <phrase title="admin_navigation.nfDiscordChannelsAlert" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Enviar alerta al canal]]></phrase>
+  <phrase title="admin_navigation.nfDiscordChannelsList" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Listar todos los canales]]></phrase>
+  <phrase title="admin_navigation.nfDiscordOptions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Opciones de Discord]]></phrase>
+  <phrase title="admin_navigation.nfDiscordRolesList" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Roles de Discord]]></phrase>
+  <phrase title="admin_navigation.nfDiscordRolesUserGroups" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Grupos asociados de Discord]]></phrase>
+  <phrase title="admin_navigation.nfDiscordServers" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Servidores de Discord]]></phrase>
+  <phrase title="admin_navigation.nfDiscordUserGroups" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Grupos de usuarios]]></phrase>
+  <phrase title="admin_navigation.nfDiscordUsers" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Usuarios]]></phrase>
+  <phrase title="admin_navigation.nfDiscordUsersList" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Listar miembros del servidor]]></phrase>
+  <phrase title="admin_navigation.nfTestDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Probar integración de Discord]]></phrase>
+  <phrase title="admin_permission.nfConfigureDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Configurar integración de Discord]]></phrase>
+  <phrase title="con_acc.discord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Discord]]></phrase>
+  <phrase title="con_acc.nfDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Discord]]></phrase>
+  <phrase title="con_acc.nfDiscord_client_id" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[ID de cliente]]></phrase>
+  <phrase title="con_acc.nfDiscord_client_id_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El ID de cliente puede obtenerse después de crear una nueva aplicación Web API en el sitio de Discord <a href="https://discord.com/developers/applications/me" target="_blank">aquí</a>.]]></phrase>
+  <phrase title="con_acc.nfDiscord_client_secret" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Secreto del cliente]]></phrase>
+  <phrase title="con_acc.nfDiscord_client_secret_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El secreto del cliente puede obtenerse después de crear una nueva aplicación Web API en el sitio de Discord <a href="https://discord.com/developers/applications/me" target="_blank">aquí</a>.]]></phrase>
+  <phrase title="con_acc.nfDiscord_guild_id" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[ID del servidor]]></phrase>
+  <phrase title="con_acc.nfDiscord_guild_id_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Este es el ID del servidor de Discord que integrarás con XenForo. Para más información sobre cómo obtener el ID de tu servidor, consulta <a href="https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-" target="_blank">esta guía</a>.]]></phrase>
+  <phrase title="con_acc.nfDiscord_token" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Token del bot]]></phrase>
+  <phrase title="con_acc.nfDiscord_token_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El token del bot de tu aplicación de Discord puede obtenerse después de asociar un usuario bot a tu nueva aplicación Web API <a href="https://discord.com/developers/applications/me" target="_blank">aquí</a>.
+<br /><br />
+Se recomienda que tu bot no sea público y también asegurarte de que 'Require OAuth2 Code Grant' no esté marcado.
+<br /><br />
+Una vez completados estos pasos, invita a tu nuevo bot a tu servidor de Discord visitando <a href="admin.php?discord/invite-bot" target="_blank">esta página</a>.]]></phrase>
+  <phrase title="con_acc_desc.nfDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[]]></phrase>
+  <phrase title="cron_entry.nfDiscordCleanUp" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[NF Discord: Limpieza]]></phrase>
+  <phrase title="cron_entry.nfDiscordReportNotices" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[NF Discord: Resúmenes de reportes]]></phrase>
+  <phrase title="discord_role_ids" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Roles de Discord]]></phrase>
+  <phrase title="nfDiscord_OldOpenReportFirstThreshold" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Notificar reportes abiertos después de]]></phrase>
+  <phrase title="nfDiscord_OldOpenReportRepeatThreshold" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Recordatorio de reportes antiguos después de]]></phrase>
+  <phrase title="nfDiscord_inactive_server" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[inactivo]]></phrase>
+  <phrase title="nfDiscord_no_permission_to_dm" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[El sitio no tiene permiso para enviarte mensajes directos de Discord y estas opciones se han desactivado.]]></phrase>
+  <phrase title="nfDiscord_notice.report_move" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Reporte movido]]></phrase>
+  <phrase title="nfDiscord_notice.report_new" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Nuevo reporte]]></phrase>
+  <phrase title="nfDiscord_notice.report_old_open_reports" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[{queueName} tiene {openCount} reportes abiertos con más de {time} horas de antigüedad]]></phrase>
+  <phrase title="nfDiscord_notice.report_reopened" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Reporte reabierto]]></phrase>
+  <phrase title="nfDiscord_notice.report_too_many_open" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[{queueName} tiene más de {openThreshold} reportes abiertos; actualmente tiene {openCount} reportes abiertos]]></phrase>
+  <phrase title="nfDiscord_notice.thread_approved" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[{name} publicó el tema {title} en {nodeName}]]></phrase>
+  <phrase title="nfDiscord_notice.thread_new" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[{name} publicó el tema {title} en {nodeName}]]></phrase>
+  <phrase title="nfDiscord_notice.thread_promote" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[El tema {title} en {nodeName} fue promocionado]]></phrase>
+  <phrase title="nfDiscord_notice.thread_reply" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[{name} respondió al tema {title} en {nodeName}]]></phrase>
+  <phrase title="nfDiscord_notice.threadmark_approved" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[Nuevo {category} en {title}]]></phrase>
+  <phrase title="nfDiscord_notice.threadmark_new" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[Nuevo {category} en {title}]]></phrase>
+  <phrase title="nfDiscord_notice.ticket_approved" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[El ticket {title} de {name} en {category} fue aprobado]]></phrase>
+  <phrase title="nfDiscord_notice.ticket_new" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[{name} envió el ticket {title} en {category}]]></phrase>
+  <phrase title="nfDiscord_notice.ticket_reply" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[{name} respondió al ticket {title}]]></phrase>
+  <phrase title="nfDiscord_notice.user_association" addon_id="NF/Discord" version_id="2080170" version_string="2.8.1"><![CDATA[{discordUser} vinculó su cuenta con {username}]]></phrase>
+  <phrase title="nfDiscord_notice.xfmg_media_new" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[{username} añadió un elemento multimedia en {category}]]></phrase>
+  <phrase title="nfDiscord_notice.xfrm_resource_new" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[{username} publicó un recurso en {category}]]></phrase>
+  <phrase title="nfDiscord_notice.xfrm_resource_update_new" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[{username} actualizó el recurso {title}]]></phrase>
+  <phrase title="nfDiscord_notice.xr_pm_product_purchase" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[{username} compró {title} por {amount}]]></phrase>
+  <phrase title="nfDiscord_notice.xr_pm_product_renewal" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[{username} renovó {title} por {amount}]]></phrase>
+  <phrase title="nfDiscord_oldOpenReportsExplain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Enviar un mensaje a Discord cuando haya reportes abiertos antiguos]]></phrase>
+  <phrase title="nfDiscord_openReportsCount" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Reportes abiertos]]></phrase>
+  <phrase title="nfDiscord_openReportsExplain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Enviar un mensaje a Discord cuando haya demasiados reportes abiertos]]></phrase>
+  <phrase title="nfDiscord_openReportsThreshold" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Tiempo de espera antes de volver a comprobar]]></phrase>
+  <phrase title="nfDiscord_perms.canAssociateUser" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Asociar usuario (Crear invitación instantánea)]]></phrase>
+  <phrase title="nfDiscord_perms.canBanMembers" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Banear miembros]]></phrase>
+  <phrase title="nfDiscord_perms.canChangeNicknamesForMembers" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Gestionar apodos]]></phrase>
+  <phrase title="nfDiscord_perms.canKickMembers" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Expulsar miembros]]></phrase>
+  <phrase title="nfDiscord_perms.canManageChannels" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Gestionar canales]]></phrase>
+  <phrase title="nfDiscord_perms.canManageRoles" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Gestionar roles]]></phrase>
+  <phrase title="nfDiscord_perms.isBotAdmin" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[El bot tiene la marca 'administrator']]></phrase>
+  <phrase title="nfDiscord_unit_retries" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[reintentos]]></phrase>
+  <phrase title="nfDiscord_word_count.post" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Palabras]]></phrase>
+  <phrase title="nfDiscord_word_count.thread" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Total de palabras]]></phrase>
+  <phrase title="nf_discord_account_connected" addon_id="NF/Discord" version_id="2070403" version_string="2.7.4"><![CDATA[Cuenta conectada a Discord]]></phrase>
+  <phrase title="nf_discord_add_new_server" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Añadir nuevo servidor]]></phrase>
+  <phrase title="nf_discord_add_reactions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Añadir reacciones]]></phrase>
+  <phrase title="nf_discord_add_reactions_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden añadir nuevas reacciones a un mensaje. Los miembros todavía podrán reaccionar usando reacciones ya añadidas a mensajes sin este permiso.]]></phrase>
+  <phrase title="nf_discord_add_server" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Añadir servidor]]></phrase>
+  <phrase title="nf_discord_announce_association_in_channel" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Anunciar vinculación en el canal]]></phrase>
+  <phrase title="nf_discord_automatically_add_new_users_to_this_server" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Añadir automáticamente nuevos usuarios a este servidor]]></phrase>
+  <phrase title="nf_discord_automatically_add_users_in_selected_user_groups_to_this_server" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Añadir automáticamente a este servidor a los usuarios de los grupos seleccionados]]></phrase>
+  <phrase title="nf_discord_bot" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Bot de Discord]]></phrase>
+  <phrase title="nf_discord_bot_connection_attempt_unsuccessful_verify_details" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El intento de conexión no tuvo éxito. Verifica los datos de la API de Discord y que tu servidor tenga DNS funcional y pueda realizar conexiones HTTPS salientes.]]></phrase>
+  <phrase title="nf_discord_bot_permissions" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Permisos del bot]]></phrase>
+  <phrase title="nf_discord_bot_present" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Bot presente]]></phrase>
+  <phrase title="nf_discord_bot_should_be_present_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Para interactuar y publicar mensajes en tu canal, debe haber un bot de Discord presente en tu servidor. <br/><br/>
+
+Necesitarás obtener el token de autorización de tu bot después de asociarlo con tu aplicación Web API <a href="https://discord.com/developers/applications/me" target="_blank">aquí</a>. Asegúrate de que tu bot no sea público y de que 'Require OAuth2 Code Grant' no esté marcado.<br/><br/>
+
+Una vez tengas el token de autorización de tu bot, introdúcelo en el <a href="admin.php?options/groups/nfDiscord/" target="_blank">área de opciones</a> e invita a tu nuevo bot a tu servidor de Discord usando la herramienta de abajo.]]></phrase>
+  <phrase title="nf_discord_bot_will_not_be_able_to_make_changes_to_server_owner_or_any_users" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[El bot no podrá hacer cambios al propietario del servidor ni a ningún usuario que tenga roles por encima de él en la jerarquía.<br /><br />
+
+Una vez que el bot esté en el servidor, asegúrate de que su rol esté por encima de tantos roles como sea posible.]]></phrase>
+  <phrase title="nf_discord_channel_name" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Nombre del canal]]></phrase>
+  <phrase title="nf_discord_channel_topic" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Tema del canal]]></phrase>
+  <phrase title="nf_discord_channel_topic_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Una breve descripción del canal que se muestra junto al nombre en Discord. Solo afecta a los canales de <b>texto</b>.]]></phrase>
+  <phrase title="nf_discord_channels" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Canales]]></phrase>
+  <phrase title="nf_discord_channels_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Selecciona el/los canal(es) de texto que deseas alertar.]]></phrase>
+  <phrase title="nf_discord_connection_attempt_unsuccessful_verify_details" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El intento de conexión no tuvo éxito. Verifica los datos de tu API de Discord y asegúrate de que el bot haya sido invitado a tu servidor.]]></phrase>
+  <phrase title="nf_discord_connection_status" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Estado de conexión]]></phrase>
+  <phrase title="nf_discord_connection_status_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Necesitamos poder conectarnos a tu servidor de Discord antes de que esto funcione. Asegúrate de que todos los datos de la API sean correctos <a href="admin.php?connected-accounts/nfDiscord/edit" target="_blank">aquí</a>.]]></phrase>
+  <phrase title="nf_discord_conversation_reply_subject" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[{title} - Nueva respuesta a tu conversación]]></phrase>
+  <phrase title="nf_discord_create_new_channel" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Crear nuevo canal]]></phrase>
+  <phrase title="nf_discord_default_server" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Servidor predeterminado]]></phrase>
+  <phrase title="nf_discord_discord_not_configured" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Discord aún no se ha configurado. Ve al <a href="admin.php?connected-accounts/nfDiscord/edit">área de Cuentas conectadas</a> para comenzar.]]></phrase>
+  <phrase title="nf_discord_discord_options" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Opciones de Discord]]></phrase>
+  <phrase title="nf_discord_discord_sync_log" addon_id="NF/Discord" version_id="2070072" version_string="2.7.0"><![CDATA[Registro de sincronización de Discord]]></phrase>
+  <phrase title="nf_discord_dm_on_alert" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Recibir MD de Discord al recibir una nueva alerta]]></phrase>
+  <phrase title="nf_discord_dm_on_conversation" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Recibir MD de Discord al recibir un nuevo mensaje de conversación]]></phrase>
+  <phrase title="nf_discord_easily_recognise_this_server_amongst_others_connected_to_your_site_by" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Reconoce fácilmente este servidor entre otros conectados a tu sitio dándole un nombre amigable.]]></phrase>
+  <phrase title="nf_discord_edit_channel" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Editar canal]]></phrase>
+  <phrase title="nf_discord_edit_server" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Editar servidor]]></phrase>
+  <phrase title="nf_discord_enable_posting_of_threadmarks_to_discord" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Habilitar publicación de threadmarks en Discord]]></phrase>
+  <phrase title="nf_discord_enable_posting_to_discord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Habilitar publicación en Discord]]></phrase>
+  <phrase title="nf_discord_feature_not_available_while_rated_limited" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Algunas funciones no están disponibles actualmente mientras {board} está siendo limitado por tasa por Discord. Vuelve a intentarlo más tarde.]]></phrase>
+  <phrase title="nf_discord_friendly_name" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Nombre amigable]]></phrase>
+  <phrase title="nf_discord_general_permissions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Permisos generales]]></phrase>
+  <phrase title="nf_discord_guild_id" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[ID del servidor]]></phrase>
+  <phrase title="nf_discord_if_enabled_users_that_connect_their_discord_account_to_their_xenforo" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Si está activado, los usuarios que conecten su cuenta de Discord con su cuenta de XenForo se añadirán automáticamente a este servidor. Puedes restringir el acceso a este servidor a grupos de usuarios específicos más abajo.]]></phrase>
+  <phrase title="nf_discord_if_no_categories_selected_but_threadmark_posting_is_enabled" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Si no se selecciona ninguna categoría pero la publicación de threadmarks está activada, se enviarán notificaciones para todos los nuevos threadmarks.]]></phrase>
+  <phrase title="nf_discord_include_replies_made_to_threads" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Incluir respuestas hechas a los temas]]></phrase>
+  <phrase title="nf_discord_invite_bot" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Invitar bot]]></phrase>
+  <phrase title="nf_discord_invite_bot_explain" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Debe haber un bot presente en tu servidor para que la integración funcione. Usa el botón de abajo para invitar al bot a tu servidor con permisos administrativos.]]></phrase>
+  <phrase title="nf_discord_invite_bot_to_server" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Invitar bot al servidor]]></phrase>
+  <phrase title="nf_discord_it_works_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Nuestras pruebas muestran que XenForo y tu servidor de Discord se están comunicando correctamente. Todo está listo.]]></phrase>
+  <phrase title="nf_discord_join" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Unirse]]></phrase>
+  <phrase title="nf_discord_join_pending" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Unión pendiente]]></phrase>
+  <phrase title="nf_discord_joined" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Ya unido]]></phrase>
+  <phrase title="nf_discord_kick_on_lacking_allowed_groups" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Expulsar al usuario si ya no pertenece a grupos de usuarios permitidos]]></phrase>
+  <phrase title="nf_discord_kick_on_lacking_allowed_groups_explain" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[]]></phrase>
+  <phrase title="nf_discord_link_your_accounts" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[Vincula tus cuentas]]></phrase>
+  <phrase title="nf_discord_locally_stored_server_information_is_periodically_synced_with_discord_but" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[La información del servidor almacenada localmente se sincroniza periódicamente con Discord, pero puedes usar esta herramienta para forzar que ocurra más rápido.]]></phrase>
+  <phrase title="nf_discord_logo_url" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[URL del logo]]></phrase>
+  <phrase title="nf_discord_manage_emojis" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Gestionar emojis]]></phrase>
+  <phrase title="nf_discord_manage_emojis_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden gestionar los emojis del servidor.]]></phrase>
+  <phrase title="nf_discord_manage_webhooks" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Gestionar webhooks]]></phrase>
+  <phrase title="nf_discord_manage_webhooks_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden gestionar webhooks. <b>Este permiso requiere que la cuenta del propietario use autenticación de dos factores cuando se usa en un servidor que tenga 2FA global activado.</b>]]></phrase>
+  <phrase title="nf_discord_message_embed_color" addon_id="NF/Discord" version_id="2080075" version_string="2.8.0"><![CDATA[Color de incrustación del mensaje]]></phrase>
+  <phrase title="nf_discord_mirror_alerts" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Reflejar alertas de Discord]]></phrase>
+  <phrase title="nf_discord_mirror_alerts_desc" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Para que esta opción funcione, tendrás que haber vinculado tu cuenta de Discord mediante el área de cuentas conectadas.]]></phrase>
+  <phrase title="nf_discord_mirror_alerts_to_discord_dms" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Reflejar automáticamente tus alertas en tus MD de Discord]]></phrase>
+  <phrase title="nf_discord_no_channel_selected" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Ningún canal seleccionado]]></phrase>
+  <phrase title="nf_discord_no_channels_found_perhaps_bot_lacks_permissions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[No se encontraron canales. Quizá al bot le falte el permiso "Manage Channels" en este servidor.]]></phrase>
+  <phrase title="nf_discord_no_role_selected" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Ningún rol seleccionado]]></phrase>
+  <phrase title="nf_discord_no_roles_detected" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[No se pudieron cargar los roles de Discord de este servidor. <br /><br />
+
+<strong>Pasos de solución de problemas:</strong>
+<ul>
+<li>Vuelve a sincronizar el servidor.</li>
+<li>Verifica que el ID del servidor de arriba sea correcto y corresponda al servidor de Discord adecuado.</li>
+<li>Comprueba que el usuario bot esté realmente en este servidor de Discord.</li>
+<li>Verifica que el usuario bot tenga los permisos "Administrator" o "Manage roles".</li>
+</ul>]]></phrase>
+  <phrase title="nf_discord_no_roles_found_perhaps_bot_lacks_permissions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[No se encontraron roles. Quizá al bot le falte el permiso "Manage Roles".]]></phrase>
+  <phrase title="nf_discord_notify_new_reports" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Notificar nuevos reportes]]></phrase>
+  <phrase title="nf_discord_notify_reopened_reports" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Notificar reportes reabiertos]]></phrase>
+  <phrase title="nf_discord_only_allow_users_in_selected_user_groups_to_join_this_server" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Permitir que solo los usuarios de los grupos seleccionados se unan a este servidor]]></phrase>
+  <phrase title="nf_discord_only_notify_for_threadmarks_in_following_categories" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Notificar solo los threadmarks de las siguientes categorías]]></phrase>
+  <phrase title="nf_discord_only_users_in_these_user_groups" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Solo usuarios en estos grupos de usuarios]]></phrase>
+  <phrase title="nf_discord_only_users_not_in_these_user_groups" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Solo usuarios que no estén en estos grupos de usuarios]]></phrase>
+  <phrase title="nf_discord_open_websocket" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Abrir WebSocket]]></phrase>
+  <phrase title="nf_discord_picking_color_will_override_color_set_in_options_for_add_on" addon_id="NF/Discord" version_id="2080075" version_string="2.8.0"><![CDATA[Elegir un color anulará el color configurado en las opciones del addon.]]></phrase>
+  <phrase title="nf_discord_promote_message_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Si se establece este mensaje, precederá al enlace del tema.]]></phrase>
+  <phrase title="nf_discord_promote_to_discord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Promocionar en Discord]]></phrase>
+  <phrase title="nf_discord_provide_url_discord_logo_should_redirect_to_when_clicked" addon_id="NF/Discord" version_id="2070402" version_string="2.7.4"><![CDATA[Proporciona la URL a la que debe redirigir el logo de Discord al hacer clic. Si no se introduce nada aquí, el logo de Discord redirigirá a la página de cuentas conectadas de XenForo.]]></phrase>
+  <phrase title="nf_discord_purchase_record" addon_id="NF/Discord" version_id="2080075" version_string="2.8.0"><![CDATA[Registro de compra]]></phrase>
+  <phrase title="nf_discord_reconnect_your_discord_account_to_take_advantage_of_new_features" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[<a href="{reconnectUrl}">Vuelve a conectar tu cuenta de Discord</a> para aprovechar las nuevas funciones.]]></phrase>
+  <phrase title="nf_discord_rejoin" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Volver a unirse]]></phrase>
+  <phrase title="nf_discord_requested_discord_server_not_found" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[No se pudo encontrar el servidor de Discord solicitado]]></phrase>
+  <phrase title="nf_discord_role_name" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Nombre del rol]]></phrase>
+  <phrase title="nf_discord_role_position" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Posición del rol]]></phrase>
+  <phrase title="nf_discord_roles" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Roles]]></phrase>
+  <phrase title="nf_discord_select_server_to_retrieve_online_user_counts_from" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[Selecciona el servidor del que obtener el recuento de usuarios en línea. Ten en cuenta que los datos se almacenarán en caché durante un breve periodo.]]></phrase>
+  <phrase title="nf_discord_select_text_channel" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Selecciona un canal de texto]]></phrase>
+  <phrase title="nf_discord_selecting_channel_here_will_post_new_message_whenever_user" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Seleccionar aquí un canal publicará un nuevo mensaje cada vez que un usuario vincule su cuenta de Discord por primera vez.]]></phrase>
+  <phrase title="nf_discord_selecting_user_groups_here_will_only_allow_users_in_applicable_groups" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Seleccionar grupos de usuarios aquí solo permitirá que los usuarios de los grupos aplicables puedan unirse a este servidor. Para que esto sea efectivo, no debes usar enlaces de invitación de Discord y toda la entrada al servidor debe estar controlada por este addon.]]></phrase>
+  <phrase title="nf_discord_send_purchase_notifications_to_discord" addon_id="NF/Discord" version_id="2080075" version_string="2.8.0"><![CDATA[Enviar notificaciones de compra a Discord]]></phrase>
+  <phrase title="nf_discord_server" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Servidor de Discord]]></phrase>
+  <phrase title="nf_discord_server_active" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Activo]]></phrase>
+  <phrase title="nf_discord_server_active_explain" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Si está inactivo, el servidor no se usará para sincronización ni asociación, pero conservará la configuración.]]></phrase>
+  <phrase title="nf_discord_servers" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Servidores]]></phrase>
+  <phrase title="nf_discord_sign_up_or_login" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[Registrarse o iniciar sesión]]></phrase>
+  <phrase title="nf_discord_sync_err.join_failed_oauth_invalid" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Token oauth no válido; prueba desvinculando y volviendo a vincular]]></phrase>
+  <phrase title="nf_discord_sync_err.join_failed_rate_limited" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[La unión falló debido a un límite de tasa; se volverá a intentar en breve]]></phrase>
+  <phrase title="nf_discord_sync_err.join_failed_unknown" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[No se pudo añadir al servidor]]></phrase>
+  <phrase title="nf_discord_sync_now" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Sincronizar ahora]]></phrase>
+  <phrase title="nf_discord_sync_server" addon_id="NF/Discord" version_id="2070072" version_string="2.7.0"><![CDATA[Sincronizar servidor]]></phrase>
+  <phrase title="nf_discord_sync_servers" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Sincronizar servidores]]></phrase>
+  <phrase title="nf_discord_syncing" addon_id="NF/Discord" version_id="2070071" version_string="2.7.0 Beta 1"><![CDATA[Sincronizando]]></phrase>
+  <phrase title="nf_discord_test_discord_integration" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Probar integración de Discord]]></phrase>
+  <phrase title="nf_discord_test_server" addon_id="NF/Discord" version_id="2070072" version_string="2.7.0"><![CDATA[Probar servidor]]></phrase>
+  <phrase title="nf_discord_text_permissions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Permisos de texto]]></phrase>
+  <phrase title="nf_discord_this_friendly_name_is_already_in_use" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Este nombre amigable ya está en uso]]></phrase>
+  <phrase title="nf_discord_this_is_discord_server_that_you_will_be_using_for_role_syncing" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Este es el servidor de Discord que usarás para la sincronización de roles. Puedes crear servidores adicionales <a href="admin.php?discord/servers" target="_blank">yendo aquí</a>.]]></phrase>
+  <phrase title="nf_discord_this_is_server_id_of_additional_discord_server_youll_be_connecting" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Este es el ID del servidor de Discord adicional que vas a conectar. Para más información sobre cómo obtener el ID de tu servidor, consulta <a href="https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-" target="_blank">esta guía</a>.]]></phrase>
+  <phrase title="nf_discord_this_server_has_already_been_associated" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Este servidor ya ha sido asociado]]></phrase>
+  <phrase title="nf_discord_this_will_allow_you_to_completely_disable_receiving_discord_dms_for_new" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Esto te permitirá desactivar por completo la recepción de MD de Discord para nuevas alertas.]]></phrase>
+  <phrase title="nf_discord_use_external_emojis" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Usar emojis externos]]></phrase>
+  <phrase title="nf_discord_use_external_emojis_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden usar emojis de otros servidores en este servidor.]]></phrase>
+  <phrase title="nf_discord_use_this_tool_to_diagnose_discord_issues" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Usa esta herramienta para diagnosticar problemas de conexión entre Discord y XenForo.]]></phrase>
+  <phrase title="nf_discord_users_in_these_xenforo_user_groups_should_get_this_role" addon_id="NF/Discord" version_id="2070071" version_string="2.7.0 Beta 1"><![CDATA[Los usuarios de estos grupos de XenForo deberían recibir este rol...]]></phrase>
+  <phrase title="nf_discord_users_in_this_discord_role_should_get_these_xenforo_user_groups" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Los usuarios con este rol de Discord deberían recibir estos grupos de usuarios de XenForo]]></phrase>
+  <phrase title="nf_discord_users_in_user_groups_selected_here_will_automatically_be_added_to_this" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Los usuarios de los grupos seleccionados aquí se añadirán automáticamente a este servidor una vez conecten su cuenta de Discord con su cuenta de XenForo. Los grupos de usuarios que no tengan permitido unirse a este servidor (configurado abajo) no se añadirán al servidor.]]></phrase>
+  <phrase title="nf_discord_voice_permissions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Permisos de voz]]></phrase>
+  <phrase title="nf_discord_websocket_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Para que XenForo pueda retransmitir mensajes a través del bot de Discord, primero debes enviar un 'heart beat' a los servidores de Discord. Usa el botón de abajo para activarlo y debería quedar listo.]]></phrase>
+  <phrase title="nf_discord_widget_enabled" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Widget activado]]></phrase>
+  <phrase title="nf_discord_widget_enabled_explain" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Antes de usar los widgets proporcionados por este addon, debes asegurarte de que el soporte de widgets esté activado en la configuración de tu servidor de Discord. Activa el soporte de widgets marcando la casilla correspondiente en la pestaña Widget dentro de la configuración del servidor de Discord.]]></phrase>
+  <phrase title="nf_discord_widget_online_count_footer" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[Vincula tu cuenta a Discord para obtener funcionalidad adicional.]]></phrase>
+  <phrase title="nf_discord_x_users_online" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[<strong>{count}</strong> usuarios en línea]]></phrase>
+  <phrase title="nf_discord_you_may_also_use_phrase_title_which_will_be_replaced" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[También puedes usar {phrase:phrase_title}, que será reemplazado por el texto de la frase en el idioma predeterminado.]]></phrase>
+  <phrase title="nf_discord_you_may_not_delete_default_server" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[No puedes eliminar el servidor predeterminado.]]></phrase>
+  <phrase title="nfd_associate_with_discord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Asociar con Discord]]></phrase>
+  <phrase title="nfd_associated_discord_account" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Cuenta de Discord asociada]]></phrase>
+  <phrase title="nfd_associated_roles" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Roles de Discord asociados]]></phrase>
+  <phrase title="nfd_channels" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Canales]]></phrase>
+  <phrase title="nfd_create_new_role" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Crear nuevo rol]]></phrase>
+  <phrase title="nfd_disassociate_discord_account" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Desasociar cuenta de Discord]]></phrase>
+  <phrase title="nfd_discord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Discord]]></phrase>
+  <phrase title="nfd_discord_integration" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Integración con Discord]]></phrase>
+  <phrase title="nfd_discord_must_be_configured_prior_to_use" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Discord debe estar configurado antes de poder configurar esta opción.]]></phrase>
+  <phrase title="nfd_do_not_assign_role_that_bot_is_in" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[El bot debería estar en un rol exclusivo para él y no debería asignarse a usuarios.]]></phrase>
+  <phrase title="nfd_edit_role" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Editar rol]]></phrase>
+  <phrase title="nfd_join_server" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Unirse al servidor]]></phrase>
+  <phrase title="nfd_message_must_not_be_empty" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Tu mensaje no puede estar vacío.]]></phrase>
+  <phrase title="nfd_message_too_long" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Tu mensaje debe tener menos de 2000 caracteres]]></phrase>
+  <phrase title="nfd_no_channels" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[No se seleccionaron canales a los que enviar el mensaje]]></phrase>
+  <phrase title="nfd_permission_administrator_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso tienen todos los permisos y además omiten los permisos específicos de canal. Es un permiso peligroso de conceder.]]></phrase>
+  <phrase title="nfd_permission_attach_files" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Adjuntar archivos]]></phrase>
+  <phrase title="nfd_permission_attach_files_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden subir archivos al canal seleccionado.]]></phrase>
+  <phrase title="nfd_permission_ban_members" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Banear miembros]]></phrase>
+  <phrase title="nfd_permission_ban_members_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden banear a otros miembros del servidor.]]></phrase>
+  <phrase title="nfd_permission_change_nickname" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Cambiar apodo]]></phrase>
+  <phrase title="nfd_permission_change_nickname_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden cambiar su propio apodo.]]></phrase>
+  <phrase title="nfd_permission_connect" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Conectar]]></phrase>
+  <phrase title="nfd_permission_connect_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden conectarse a canales de voz.]]></phrase>
+  <phrase title="nfd_permission_create_instant_invite" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Crear invitación instantánea]]></phrase>
+  <phrase title="nfd_permission_create_instant_invite_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden crear invitaciones instantáneas para que nuevos usuarios se unan al servidor.]]></phrase>
+  <phrase title="nfd_permission_deafen_members" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Ensordecer miembros]]></phrase>
+  <phrase title="nfd_permission_deafen_members_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden ensordecer a otros miembros.]]></phrase>
+  <phrase title="nfd_permission_embed_links" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Incrustar enlaces]]></phrase>
+  <phrase title="nfd_permission_embed_links_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden hacer que sus enlaces muestren una vista previa debajo del enlace.]]></phrase>
+  <phrase title="nfd_permission_kick_members" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Expulsar miembros]]></phrase>
+  <phrase title="nfd_permission_kick_members_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden expulsar a otros miembros del servidor.]]></phrase>
+  <phrase title="nfd_permission_manage_channels" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Gestionar canales]]></phrase>
+  <phrase title="nfd_permission_manage_channels_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden crear nuevos canales y editar o eliminar los existentes.]]></phrase>
+  <phrase title="nfd_permission_manage_messages" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Gestionar mensajes]]></phrase>
+  <phrase title="nfd_permission_manage_messages_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden eliminar mensajes de otros miembros o fijar cualquier mensaje.]]></phrase>
+  <phrase title="nfd_permission_manage_nickname_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden cambiar los apodos de otros miembros.]]></phrase>
+  <phrase title="nfd_permission_manage_nicknames" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Gestionar apodos]]></phrase>
+  <phrase title="nfd_permission_manage_roles" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Gestionar roles]]></phrase>
+  <phrase title="nfd_permission_manage_roles_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden crear nuevos roles y editar/eliminar roles inferiores a este.]]></phrase>
+  <phrase title="nfd_permission_manage_server" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Gestionar servidor]]></phrase>
+  <phrase title="nfd_permission_manage_server_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden cambiar el nombre del servidor o la región de voz.]]></phrase>
+  <phrase title="nfd_permission_mention_everyone" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Mencionar a todos]]></phrase>
+  <phrase title="nfd_permission_mention_everyone_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden activar notificaciones push para todos los miembros de este canal comenzando un mensaje con <b>@everyone</b> o <b>@here</b>.]]></phrase>
+  <phrase title="nfd_permission_move_members" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Mover miembros]]></phrase>
+  <phrase title="nfd_permission_move_members_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden arrastrar a otros miembros fuera de este canal. Solo pueden mover miembros entre canales a los que tanto ellos como el miembro que mueven tengan acceso.]]></phrase>
+  <phrase title="nfd_permission_mute_members" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Silenciar miembros]]></phrase>
+  <phrase title="nfd_permission_mute_members_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden silenciar el micrófono de otro miembro.]]></phrase>
+  <phrase title="nfd_permission_read_message_history" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Leer historial de mensajes]]></phrase>
+  <phrase title="nfd_permission_read_message_history_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden ver el historial de mensajes del canal seleccionado.]]></phrase>
+  <phrase title="nfd_permission_read_messages" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Leer mensajes]]></phrase>
+  <phrase title="nfd_permission_read_messages_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden ver mensajes en canales de chat.]]></phrase>
+  <phrase title="nfd_permission_send_messages" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Enviar mensajes]]></phrase>
+  <phrase title="nfd_permission_send_messages_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden publicar mensajes en canales de chat.]]></phrase>
+  <phrase title="nfd_permission_send_tts_messages" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Enviar mensajes TTS]]></phrase>
+  <phrase title="nfd_permission_send_tts_messages_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden enviar mensajes de texto a voz comenzando un mensaje con <b>/tts</b>. Estos mensajes pueden ser escuchados por cualquiera centrado en el canal.]]></phrase>
+  <phrase title="nfd_permission_speak" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Hablar]]></phrase>
+  <phrase title="nfd_permission_speak_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros con este permiso pueden hablar en canales de voz.]]></phrase>
+  <phrase title="nfd_permission_use_vad" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Usar actividad de voz]]></phrase>
+  <phrase title="nfd_permission_use_vad_hint" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Los miembros deberán usar Pulsar para hablar en este canal si este permiso no está permitido.]]></phrase>
+  <phrase title="nfd_syncing_discord_server_groups" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Sincronizando roles del servidor de Discord]]></phrase>
+  <phrase title="nfd_updated_role_via_forum" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Rol actualizado mediante el foro]]></phrase>
+  <phrase title="nfd_x_assigned_roles" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[{x} roles asignados]]></phrase>
+  <phrase title="nfd_your_account_is_not_currently_associated_with_a_discord_account" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Tu cuenta no está asociada actualmente con una cuenta de Discord.
+
+Asociarla con Discord facilita que se te asignen tus roles correctos en Discord.]]></phrase>
+  <phrase title="nfd_your_alert_was_sent_to_x_channels" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Tu alerta se envió correctamente a {x} canales.]]></phrase>
+  <phrase title="nfd_your_alert_was_unable_to_send_to_x_channels" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[No pudimos enviar tu alerta a {x} canales.]]></phrase>
+  <phrase title="option.nfDiscordAllowDiscordDMs" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Permitir envío de MD]]></phrase>
+  <phrase title="option.nfDiscordAllowDiscordLogin" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Permitir registro e inicio de sesión mediante Discord]]></phrase>
+  <phrase title="option.nfDiscordAppKey" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[App / ID de cliente]]></phrase>
+  <phrase title="option.nfDiscordAppSecret" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[App / Secreto del cliente]]></phrase>
+  <phrase title="option.nfDiscordArchivedQueueLength" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Longitud del registro de cola archivada]]></phrase>
+  <phrase title="option.nfDiscordAssocKickServer" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Expulsar del servidor de Discord al desasociar]]></phrase>
+  <phrase title="option.nfDiscordAvatarSync" addon_id="NF/Discord" version_id="2070071" version_string="2.7.0 Beta 1"><![CDATA[Actualizar avatar de XenForo tras la sincronización inicial correcta]]></phrase>
+  <phrase title="option.nfDiscordBanSync" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Habilitar sincronización de baneos de XenForo con baneos de Discord]]></phrase>
+  <phrase title="option.nfDiscordBotRole" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Rol del bot]]></phrase>
+  <phrase title="option.nfDiscordEmbedColor" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Color predeterminado del mensaje]]></phrase>
+  <phrase title="option.nfDiscordEnableSync" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Habilitar sincronización de cuentas de XenForo con cuentas de Discord]]></phrase>
+  <phrase title="option.nfDiscordFooterIcon" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Icono de pie predeterminado]]></phrase>
+  <phrase title="option.nfDiscordGuildId" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[ID del servidor]]></phrase>
+  <phrase title="option.nfDiscordKickOnGroup" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Expulsar del servidor según pertenencia a grupo]]></phrase>
+  <phrase title="option.nfDiscordLogDM403Failure" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Registrar fallos de permisos MD de la API de Discord]]></phrase>
+  <phrase title="option.nfDiscordLogRateLimiting" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Registrar limitación de tasa de la API de Discord]]></phrase>
+  <phrase title="option.nfDiscordOverwriteRoles" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Sobrescribir roles de Discord tras una sincronización correcta]]></phrase>
+  <phrase title="option.nfDiscordOwnerId" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[ID del propietario del servidor]]></phrase>
+  <phrase title="option.nfDiscordRetryTillAbandon" addon_id="NF/Discord" version_id="2070070" version_string="2.7.0"><![CDATA[Límite de reintentos de mensajes en cola]]></phrase>
+  <phrase title="option.nfDiscordSyncAdminGroups" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Sincronizar grupos con permiso de administrador]]></phrase>
+  <phrase title="option.nfDiscordToken" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Token de autorización del bot]]></phrase>
+  <phrase title="option.nfDiscordUpdateNicks" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Actualizar apodos en Discord tras una sincronización correcta]]></phrase>
+  <phrase title="option.nf_discord_enable_login" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Permitir que los usuarios inicien sesión mediante Discord]]></phrase>
+  <phrase title="option_explain.nfDiscordAllowDiscordDMs" addon_id="NF/Discord" version_id="2080700" version_string="2.8.7"><![CDATA[Desmarcar esto evitará que este addon pueda reflejar alertas a Discord como mensajes directos]]></phrase>
+  <phrase title="option_explain.nfDiscordAllowDiscordLogin" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Desmarcar esto impedirá que usuarios e invitados usen Discord para iniciar sesión o registrarse en tu foro. Si quieres impedir que ciertos grupos de usuarios conecten sus cuentas de Discord, debes usar el permiso de grupo de usuarios disponible.]]></phrase>
+  <phrase title="option_explain.nfDiscordAppKey" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El ID de cliente puede obtenerse después de crear una nueva aplicación Web API en el sitio de Discord <a href="https://discordapp.com/developers/applications/me" target="_blank">aquí</a>.]]></phrase>
+  <phrase title="option_explain.nfDiscordAppSecret" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El secreto del cliente puede obtenerse después de crear una nueva aplicación Web API en el sitio de Discord <a href="https://discordapp.com/developers/applications/me" target="_blank">aquí</a>.]]></phrase>
+  <phrase title="option_explain.nfDiscordArchivedQueueLength" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[El número de días que deben conservarse los trabajos archivados en la cola de Discord. Usa 0 para conservar los registros permanentemente.]]></phrase>
+  <phrase title="option_explain.nfDiscordAssocKickServer" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Si está activado, los usuarios serán expulsados automáticamente de tu servidor de Discord cuando desvinculen su cuenta del sitio de su cuenta de Discord.]]></phrase>
+  <phrase title="option_explain.nfDiscordAvatarSync" addon_id="NF/Discord" version_id="2070071" version_string="2.7.0 Beta 1"><![CDATA[Si está activado, al sincronizar su cuenta por primera vez, a los usuarios sin avatar se les actualizará para que coincida con su perfil de Discord.]]></phrase>
+  <phrase title="option_explain.nfDiscordBanSync" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Esta función permite que los baneos realizados a través de XenForo se sincronicen con tu servidor de Discord para los usuarios que hayan asociado su cuenta.]]></phrase>
+  <phrase title="option_explain.nfDiscordBotRole" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El rol usado por el bot. Este rol será ignorado por la integración.]]></phrase>
+  <phrase title="option_explain.nfDiscordEmbedColor" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Usa esta opción para ajustar el color asociado a las notificaciones enviadas a Discord.]]></phrase>
+  <phrase title="option_explain.nfDiscordEnableSync" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Esta función permite a tus usuarios sincronizar sus cuentas de Discord con sus cuentas del foro. Asigna grupos de usuarios de XenForo a roles de usuarios de Discord <a href="admin.php?discord/groups/user" target="_blank">aquí</a> y haz que XenForo otorgue automáticamente a tus usuarios sus roles aplicables en Discord.]]></phrase>
+  <phrase title="option_explain.nfDiscordFooterIcon" addon_id="NF/Discord" version_id="2080070" version_string="2.8.0"><![CDATA[Puedes especificar o subir un icono de pie que se mostrará por defecto en las notificaciones compatibles. Ten en cuenta que los manejadores de notificaciones pueden anularlo y proporcionar el suyo propio.]]></phrase>
+  <phrase title="option_explain.nfDiscordGuildId" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Este es el ID del servidor de Discord que integrarás con XenForo. Para más información sobre cómo obtener el ID de tu servidor, consulta <a href="https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-server-ID-" target="_blank">esta guía</a>.]]></phrase>
+  <phrase title="option_explain.nfDiscordKickOnGroup" addon_id="NF/Discord" version_id="2070304" version_string="2.7.3"><![CDATA[Si está activado, expulsará automáticamente a un usuario si es miembro de estos grupos e impedirá que vuelva a unirse mediante asociación.]]></phrase>
+  <phrase title="option_explain.nfDiscordLogDM403Failure" addon_id="NF/Discord" version_id="2070676" version_string="2.7.6"><![CDATA[Discord puede devolver fallos de API al crear mensajes directos para usuarios por razones extrañas. Activar esta opción puede ayudar a diagnosticarlo.]]></phrase>
+  <phrase title="option_explain.nfDiscordLogRateLimiting" addon_id="NF/Discord" version_id="2070676" version_string="2.7.6"><![CDATA[Activa esta opción para registrar cuándo se alcanzan los límites de tasa de la API de Discord.]]></phrase>
+  <phrase title="option_explain.nfDiscordOverwriteRoles" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Si está activado, los roles de los usuarios de Discord se sobrescribirán tras una sincronización correcta. Déjalo desactivado para evitar conflictos con otros bots que otorgan roles o con flujos de trabajo que impliquen añadir y quitar usuarios manualmente de los roles.]]></phrase>
+  <phrase title="option_explain.nfDiscordOwnerId" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[No podemos modificar los roles de este usuario, así que lo omitiremos para evitar problemas.]]></phrase>
+  <phrase title="option_explain.nfDiscordRetryTillAbandon" addon_id="NF/Discord" version_id="2070676" version_string="2.7.6"><![CDATA[Cuando sea positivo, el addon dejará de intentar enviar un mensaje a Discord después de este número de fallos. Usa -1 para seguir intentándolo indefinidamente.]]></phrase>
+  <phrase title="option_explain.nfDiscordSyncAdminGroups" addon_id="NF/Discord" version_id="2070676" version_string="2.7.6"><![CDATA[Asignar grupos que tienen el permiso de administrador requiere privilegios elevados para el bot y puede no funcionar de forma fiable.]]></phrase>
+  <phrase title="option_explain.nfDiscordToken" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[El token de autorización del bot de tu aplicación de Discord puede obtenerse después de asociar un usuario bot a tu nueva aplicación Web API <a href="https://discordapp.com/developers/applications/me" target="_blank">aquí</a>.
+<br /><br />
+Se recomienda que tu bot no sea público y también asegurarte de que 'Require OAuth2 Code Grant' no esté marcado.
+<br /><br />
+Una vez completados estos pasos, invita a tu nuevo bot a tu servidor de Discord visitando <a href="admin.php?discord/invite-bot" target="_blank">esta página</a>.]]></phrase>
+  <phrase title="option_explain.nfDiscordUpdateNicks" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Esta función actualizará los apodos de los usuarios de Discord en tu servidor para que coincidan con el nombre de su cuenta de XenForo tras una sincronización correcta.]]></phrase>
+  <phrase title="option_explain.nf_discord_enable_login" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Permitir que los usuarios inicien sesión en el foro mediante su cuenta de Discord]]></phrase>
+  <phrase title="option_group.nfDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Opciones de integración de Discord]]></phrase>
+  <phrase title="option_group_description.nfDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Controles para gestionar la integración de XenForo con un servidor de Discord.]]></phrase>
+  <phrase title="permission.discord_linkAccount" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Vincular cuenta de Discord]]></phrase>
+  <phrase title="permission.forum_promoteToDiscord" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Promocionar tema en Discord]]></phrase>
+  <phrase title="permission_interface.discordPermissions" addon_id="NF/Discord" version_id="2060170" version_string="2.6.1"><![CDATA[Permisos de usuario de Discord]]></phrase>
+  <phrase title="widget_def.nfDiscordOnlineCount" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[Discord: Recuento de usuarios en línea]]></phrase>
+  <phrase title="widget_def_desc.nfDiscordOnlineCount" addon_id="NF/Discord" version_id="2070400" version_string="2.7.4"><![CDATA[Muestra el número aproximado de usuarios en línea en el servidor seleccionado junto con un botón para unirse.]]></phrase>
+</language>
