@@ -1,6 +1,6 @@
 # xenforo-spanish-translation-2.3.7
 
-Traducción al español (ES) para XenForo versión 2.3.7.
+Traducción al español (ES) para XenForo, actualizada a la versión 2.3.14.
 
 ## Cómo importarlo en el Panel de Administración
 - Inicia sesión en el `Admin CP` de XenForo (acceso en `/admin.php`, por ejemplo `https://tu-dominio/admin.php`).
@@ -22,7 +22,7 @@ Traducción al español (ES) para XenForo versión 2.3.7.
 
 ## English README
 
-Spanish (ES) translation for XenForo version 2.3.7.
+Spanish (ES) translation for XenForo, updated to version 2.3.14.
 
 ## How to import in the Admin Control Panel
 - Log in to XenForo `Admin CP` (access at `/admin.php`, e.g. `https://your-domain/admin.php`).
